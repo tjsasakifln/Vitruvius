@@ -1,13 +1,13 @@
 # Vitruvius 🏗️
 
-**BIM Coordination Platform that cuts AEC project rework by up to 70%**
+**BIM coordination prototype: IFC processing, clash detection and AI-suggested resolutions**
 
 [![License: BSL 1.1](https://img.shields.io/badge/License-BSL%201.1-blue.svg)](https://mariadb.com/bsl11/)
 [![GitHub Stars](https://img.shields.io/github/stars/tjsasakifln/Vitruvius?style=social)](https://github.com/tjsasakifln/Vitruvius/stargazers)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/release/python-3110/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 
-Vitruvius revolutionizes **BIM coordination** with **prescriptive AI** that automates clash detection and suggests viable solutions. Our platform processes native **IFC models**, integrates with **Autodesk Platform Services (APS Forge)**, and builds interactive **digital twins** using **Three.js** for advanced visualization. The **construction AI** analyzes complex geometries and metadata, reducing RFI costs and accelerating project delivery.
+Vitruvius explores **BIM coordination** with **prescriptive AI** that automates clash detection and suggests viable solutions. Our platform processes native **IFC models**, integrates with **Autodesk Platform Services (APS Forge)**, and builds interactive **digital twins** using **Three.js** for advanced visualization. The **construction AI** analyzes complex geometries and metadata, reducing RFI costs and accelerating project delivery.
 
 ## 🎯 Why This Matters?
 
@@ -17,10 +17,8 @@ Vitruvius revolutionizes **BIM coordination** with **prescriptive AI** that auto
 - **Rework represents 4-6% of total project value**
 - **52% of delays** are caused by unresolved coordination issues
 
-Vitruvius **eliminates 70% of these costs** by automating clash detection, prescribing AI-based solutions, and providing quantified metrics for decision-making.
+Vitruvius aims to reduce these costs by automating clash detection, suggesting AI-based resolutions and giving quantified metrics for decision-making. *Status: early prototype; savings have not been measured.*
 
-![Vitruvius IFC Viewer Demo](https://via.placeholder.com/800x400/f0f0f0/333333?text=Vitruvius+IFC+Viewer+%E2%80%A2+Real-time+Clash+Detection)
-*Real-time manipulation of IFC models with automatic clash detection*
 
 ## 🏗️ Technology Stack
 
